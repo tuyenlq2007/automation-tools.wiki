@@ -2,7 +2,9 @@ http://www.opensourcetesting.org/functional.php
 
 
 http://java-source.net/open-source/testing-tools
+
 http://www.hcmc-stc.org/blog/lesson-learn-for-selenium	
+
 	Automa
 	Sikuli
 	RIATest 
