@@ -2,10 +2,15 @@ Effective Collaboration
 Test Case is written online in business-facing text. When ever you write a test, you are in fact describing how the system works. In other words you’re documenting it.
 It creates a common understanding among the team members, developers and non-developers (testers, business analysts), among development team and customers.
 This helps tremendously in delivering the right system.
- 
+
+
+
 Comprehensive Automation Platform
 The biggest advantage of ITS is integrability and extensibility, it can be integrated with various auto test technologies and is being extended with new ones.
  
+
+
+
 Cost Effectiveness
 ITS implements the Continuous testing, the process of executing automated tests as part of the software delivery pipeline, that controls the execution of test as we wanted to be able to run tests whenever we please – on demand, triggered (for instance, a trigger can be a successful deploy) or scheduled and the test report will be sent to the whole Agile team immediately. This has become the go-to method for receiving fast feedback, meeting changing requirements, and optimizing quality.
  
@@ -17,15 +22,21 @@ Test result is sent to Agile team immediately and can be analyzed online.
 Furthermore, the test result will be updated to Quality Dashboard and report to Managers and Upper Managers.
 	When the pie chart is green, the product is ready for delivery.
 
+
+
 Bridging the Gap
 50% of software defects are from misunderstanding of requirement 
 In fact, 70 to 85 percent of the rework cost is due to requirements defects.
+
+
 
 ITS eliminates that risk
 Business Analysts and Customers can work together on this tool and define the Epics, User Stories or Requirements.
 Requirements can be created and edited through the web browser.
 Testers will derive acceptance tests from those requirements
 Requirements and Acceptance tests will be reviewed by customers and whole team with the fast, clear, early feedback.
+
+
 
 It encourages communication between customers, business analysts, testers, and programmers. It let them learn what their software should do.
 
