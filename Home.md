@@ -41,6 +41,11 @@ Requirements and Acceptance tests will be reviewed by customers and whole team w
 It encourages communication between customers, business analysts, testers, and programmers. It let them learn what their software should do.
 
 
+In comparison with some well-known tools, there are some advantages of ITS:
+No license fee.
+No required programming skills, it has a very low entry and learning curve
+No limitation, the extensibility is the limit of almost tools.
+Online.
 
 
 
