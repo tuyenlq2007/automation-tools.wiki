@@ -1,3 +1,5 @@
+capabilities.setCapability("requireWindowFocus", true);
+
 Effective Collaboration
 Test Case is written online in business-facing text. When ever you write a test, you are in fact describing how the system works. In other words you’re documenting it.
 It creates a common understanding among the team members, developers and non-developers (testers, business analysts), among development team and customers.
