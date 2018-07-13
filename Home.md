@@ -1,5 +1,6 @@
 capabilities.setCapability("requireWindowFocus", true);
 dom
+ie on chrome
 
 Effective Collaboration
 Test Case is written online in business-facing text. When ever you write a test, you are in fact describing how the system works. In other words you’re documenting it.
