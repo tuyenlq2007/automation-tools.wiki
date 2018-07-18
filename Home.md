@@ -1,6 +1,10 @@
 
 https://www.invensis.net/it-outsourcing-services/software-testing/outsource-regression-testing-services
 https://www.trigent.com/services/qa-testing/regression-testing.html
+Automated Regression Testing
+
+https://www.outsource2india.com/software/regression-testing-services.asp
+
 
 capabilities.setCapability("requireWindowFocus", true);
 dom
