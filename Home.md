@@ -1,6 +1,6 @@
 Automated Regression Testing Services
 http://toolsqa.com/software-testing/test-scenario/
-
+https://www.shutterstock.com/search/iteration
 
 1. Test Requirement Analysis:
 Our testing team will work with the customer on what they want out of the test. We will come up with the test specification document described detailed summary of all test groups will be tested, a test group makes sure that an end-to-end functionality of application under test is working as expected and ensures that a business flow is working as expected.
