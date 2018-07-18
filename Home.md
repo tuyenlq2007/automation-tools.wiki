@@ -1,3 +1,6 @@
+
+https://www.invensis.net/it-outsourcing-services/software-testing/outsource-regression-testing-services
+
 capabilities.setCapability("requireWindowFocus", true);
 dom
 ie on chrome
