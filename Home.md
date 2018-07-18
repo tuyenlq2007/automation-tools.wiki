@@ -1,5 +1,6 @@
 
 https://www.invensis.net/it-outsourcing-services/software-testing/outsource-regression-testing-services
+https://www.trigent.com/services/qa-testing/regression-testing.html
 
 capabilities.setCapability("requireWindowFocus", true);
 dom
