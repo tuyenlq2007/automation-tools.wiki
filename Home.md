@@ -1,3 +1,25 @@
+Automated Regression Testing Services
+http://toolsqa.com/software-testing/test-scenario/
+
+
+1. Test Requirement Analysis:
+Our testing team will work with the customer on what they want out of the test. We will come up with the test specification document described detailed summary of all test groups will be tested, a test group makes sure that an end-to-end functionality of application under test is working as expected and ensures that a business flow is working as expected.
+
+2. Prepare Test Environment
+2.1 Web Test
+2.2 Mobile Test
+
+2. Create Auto Test:
+Once these test scenarios are determined, auto testcases will be written for each scenario.
+http://toolsqa.com/software-testing/test-scenario/
+
+
+3. Test Setup
+Auto test groups will be deployed on Test Environment
+
+4. Test Execution
+Customer can execute test groups and analyze test results.
+
 
 https://www.invensis.net/it-outsourcing-services/software-testing/outsource-regression-testing-services
 https://www.trigent.com/services/qa-testing/regression-testing.html
